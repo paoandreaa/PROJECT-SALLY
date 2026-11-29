@@ -30,7 +30,7 @@ class SallyTeleop(Node):
 
         self.get_logger().info(
             "Teleoperation started! "
-            "A/D: Servo 1 | J/L: Servo 2 | Q: Exit"
+            "A/D: Servo 1 | W/S: Servo 2 | Q: Exit"
         )
 
     def read_key(self):
@@ -46,10 +46,10 @@ class SallyTeleop(Node):
         elif key == "d":
             self.angle_1 += self.step
 
-        elif key == "j":
+        elif key == "w":
             self.angle_2 -= self.step
 
-        elif key == "l":
+        elif key == "s":
             self.angle_2 += self.step
 
         else:
