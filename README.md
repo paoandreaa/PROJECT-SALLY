@@ -140,7 +140,8 @@ The head teleoperation node allows the operator to adjust the two servo position
 
 #### **Current keyboard controls:**
 
-**Servo motor control** 
+**Servo motor control**
+
 The robot's head can be controlled using the following keyboard commands:
 
 | Key   | Function           |
@@ -150,6 +151,7 @@ The robot's head can be controlled using the following keyboard commands:
 | Q     | Exit teleoperation |
 
 **DC Motor Control (Wheels)**
+
 The mobile base can be controlled using the arrow keys:
 
 | Key             | Function                  |
@@ -173,13 +175,9 @@ To launch:
 
 ## Contributors
 
-To be completed by the development Sally's developer team
-
-## Contributors
-
 | Name          | GitHub Username |
 |---------------|-----------------|
-| Paola Dallos  | [@paoandreaa]|
-| Alvaro        | [@Bleyan]|
+| Paola Dallos  | @paoandreaa|
+| Alvaro        | @Bleyan|
 
 ![IEEE RAS Javeriana Footer](sally/public/img/footer.png)
