@@ -202,7 +202,7 @@ ros2 launch sally_bring_up sally_automatic_control.launch.py
 | Name          | GitHub Username |
 |---------------|-----------------|
 | Paola Andrea Dallos  | [@paoandreaa](https://github.com/paoandreaa) |
-| Alvaro        | [@Bleyan](https://github.com) |
+| Alvaro        | [@Bleyan](https://github.com/bleyan) |
 
 ## Thank You for Exploring SALLY! 🤖
 
