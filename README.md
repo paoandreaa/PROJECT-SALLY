@@ -190,7 +190,18 @@ The initial servo positions are **90°** for both axes, with adjustments in **5�
 
 ### 🚙 Autonomous Control 
 
-The autonomous mode uses ultrasonic sensing to detect obstacles and make movement decisions.
+SALLY uses an ultrasonic sensor to measure the distance to nearby obstacles. The `obstacle_avoidance` node processes these measurements and determines the appropriate movement decision.
+
+The current obstacle detection threshold is **15 cm**.
+
+The obstacle avoidance process includes:
+
+1. **Distance Measurement:** The ultrasonic sensor continuously measures the distance to obstacles.
+2. **Obstacle Detection:** The system compares the measured distance against the 15 cm threshold.
+3. **Movement Decision:** Based on the sensor readings, the system determines whether SALLY can move forward or needs to avoid an obstacle.
+4. **Movement Control:** The `drive_controller` node receives movement commands and controls the mobile base.
+
+This allows SALLY to navigate autonomously while responding to obstacles detected by its ultrasonic sensor.
 
 To launch:
 
