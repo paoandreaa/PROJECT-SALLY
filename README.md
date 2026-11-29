@@ -1,7 +1,8 @@
-# PROJECT SALLY
+# PROJECT SALLY 🚙
 
-SALLY is an educational mobile robotics project developed using **ROS 2**. The project integrates motor control, servo-based steering, a two-degree-of-freedom neck mechanism, and ultrasonic sensing for obstacle detection. 
-The project explores both manual teleoperation and autonomus obstacle avoidance, using modular ROS 2 architecture that allows the different hardware components and software functionalities to communicate through topics and custom messages. 
+*SALLY* is an educational mobile robotics project developed using **ROS 2**. The project integrates motor control, servo-based steering, a two-degree-of-freedom neck mechanism, and ultrasonic sensing for obstacle detection. 
+
+The project explores both manual teleoperation and autonomous obstacle avoidance, using modular ROS 2 architecture that allows the different hardware components and software functionalities to communicate through topics and custom messages. 
 
 ## Technologies
 
@@ -15,31 +16,35 @@ The project explores both manual teleoperation and autonomus obstacle avoidance,
 
 The project is organized into six **ROS 2** packages, each responsible for a specific functionality.
 
+### Workspace Structure
+
+```text
 sally_ws/
 └── src/
+    ├── sally/
     ├── sally_bring_up/
     │   └── launch/
     │       ├── sally_automatic_control.launch.py
     │       └── sally_manual_control.launch.py
-    │
     ├── sally_control/
     │   ├── obstacle_avoidance.py
     │   └── drive_controller.py
-    │
     ├── sally_hardware_interface/
     │   └── serial_bridge.py
-    │
     ├── sally_msgs/
     │   └── msg/
     │       ├── ServoHead.msg
     │       └── CarMovement.msg
-    │
     ├── sally_sensors/
     │   └── ultra.py
-    │
-    └── sally_teleop/
-        ├── teleop_sally.py
-        └── sally_teleop_pca.py
+    ├── sally_teleop/
+    │   ├── teleop_sally.py
+    │   └── sally_teleop_pca.py
+    ├── install_python_dependencies.sh
+    └── requirements-hardware.txt
+```
+
+
         
 ### Package Description 
 
@@ -71,31 +76,40 @@ The main topics currently used by the project include:
 
 ### **1. Environment setup**
 
-Install Ubuntu 24.04 LTS and ROS 2 Jazzy 
+Install Ubuntu 24.04 LTS and ROS 2 Jazzy.
 Follow the official ROS 2 installation guide:
 
 [ROS 2 Jazzy Installation Guide](https://docs.ros.org/en/jazzy/Installation.html)
 
 ### **2. Create the workspace**
 
-`mkdir -p ~/sally_ws/src`
-`cd ~/sally_ws/src`
+``` bash 
+mkdir -p ~/sally_ws/src
+cd ~/sally_ws/src
+```
 
 ### **3. Clone the repository**
 
+```bash
 git clone <https://github.com/paoandreaa/PROJECT-SALLY-.git>
+```
 
 ### **4. Install dependencies**
 
 SALLY includes a custom installation script to configure the Python hardware libraries and ROS 2 dependencies.
 
+
 First, navigate to the workspace:
 
-`cd ~/sally_ws`
+``` bash 
+cd ~/sally_ws
+```
 
 Then, source the installation script:
 
-`source src/install_python_dependencies.sh`
+``` bash 
+source src/PROJECT-SALLY-/install_python_dependencies.sh
+```
 
 The script automatically:
 
@@ -113,18 +127,24 @@ The script automatically:
 
 Compile the ROS 2 packages:
 
-`colcon build`
+```bash 
+colcon build
+```
 
 ### **6. Source the workspace**
 
 After building, source the workspace:
 
-`source install/setup.bash`
+```bash
+source install/setup.bash
+```
 
 For convenience, add the following command to your .bashrc file:
 
-`echo "source ~/sally_ws/install/setup.bash" >> ~/.bashrc`
-`source ~/.bashrc`
+``` bash 
+echo "source ~/sally_ws/install/setup.bash" >> ~/.bashrc
+source ~/.bashrc
+```
 
 ## Usage
 
@@ -134,13 +154,16 @@ SALLY supports two main operating modes:
 
 The manual mode allows the operator to control the robot through ROS 2 nodes.
 
-To launch: `ros2 launch sally_bring_up sally_manual_control.launch.py`
+To launch:
+```bash 
+ros2 launch sally_bring_up sally_manual_control.launch.py
+```
 
 The head teleoperation node allows the operator to adjust the two servo positions.
 
-#### **Current keyboard controls:**
+### **Current keyboard controls:**
 
-**Servo motor control**
+#### **Servo motor control**
 
 The robot's head can be controlled using the following keyboard commands:
 
@@ -150,7 +173,7 @@ The robot's head can be controlled using the following keyboard commands:
 | W / S | Adjust servo 2     |
 | Q     | Exit teleoperation |
 
-**DC Motor Control (Wheels)**
+#### **DC Motor Control (Wheels)**
 
 The mobile base can be controlled using the arrow keys:
 
@@ -165,19 +188,22 @@ The mobile base can be controlled using the arrow keys:
 
 The initial servo positions are **90°** for both axes, with adjustments in **5°** increments.
 
-### 🚗 Autonomous Control 
+### 🚙 Autonomous Control 
 
 The autonomous mode uses ultrasonic sensing to detect obstacles and make movement decisions.
 
 To launch:
 
-`ros2 launch sally_bring_up sally_automatic_control.launch.py`
+```bash 
+ros2 launch sally_bring_up sally_automatic_control.launch.py
+```
 
 ## Contributors
-
 | Name          | GitHub Username |
 |---------------|-----------------|
-| Paola Dallos  | @paoandreaa|
-| Alvaro        | @Bleyan|
+| Paola Andrea Dallos  | [@paoandreaa](https://github.com/paoandreaa) |
+| Alvaro        | [@Bleyan](https://github.com) |
+
+## Thank You for Exploring SALLY! 🤖
 
 ![IEEE RAS Javeriana Footer](sally/public/img/footer.png)
