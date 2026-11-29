@@ -91,7 +91,7 @@ cd ~/sally_ws/src
 ### **3. Clone the repository**
 
 ```bash
-git clone <https://github.com/paoandreaa/PROJECT-SALLY-.git>
+git clone https://github.com/paoandreaa/PROJECT-SALLY-.git
 ```
 
 ### **4. Install dependencies**
