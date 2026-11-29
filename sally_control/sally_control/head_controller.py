@@ -62,8 +62,8 @@ class SallyTeleop(Node):
         # Crear mensaje
         message = ServoHead()
 
-        ServoHead.servo1 = self.angle_1
-        ServoHead.servo2 = self.angle_2
+        message.servo1 = self.angle_1
+        message.servo2 = self.angle_2
 
         # Publicar ambos ángulos
         self.angle_publisher.publish(message)
