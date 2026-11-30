@@ -5,9 +5,13 @@
 The project explores both manual teleoperation and autonomous obstacle avoidance, using modular ROS 2 architecture that allows the different hardware components and software functionalities to communicate through topics and custom messages. 
 
 <p align="center">
-  <img src="sally/public/img/sally_render.png" alt="Vista frontal" width="380" />
-  <img src="sally/public/img/sally_render_2" alt="Vista lateral" width="380" />
+  <img src="sally/public/img/sally_render.png" alt="Vista frontal" width="460" />
+  <img src="sally/public/img/sally_render_2.png" alt="Vista lateral" width="460" />
 </p>
+<p align="center">
+  <sub><em>3D CAD model and renders designed in SolidWorks.</em></sub>
+</p>
+
 
 ## Technologies
 
@@ -169,7 +173,7 @@ The head teleoperation node allows the operator to adjust the two servo position
 ### **Current keyboard controls:**
 
 <p align="center">
-  <img src="sally/public/img/keyboard_mapping.png" alt="Robot SALLY" width="600"/>
+  <img src="sally/public/img/keyboard_mapping.png" alt="Robot SALLY" width="500"/>
 </p>
 
 
