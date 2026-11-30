@@ -99,7 +99,7 @@ cd ~/sally_ws/src
 ### **3. Clone the repository**
 
 ```bash
-git clone https://github.com/paoandreaa/PROJECT-SALLY-.git
+git clone https://github.com/paoandreaa/PROJECT-SALLY.git
 ```
 
 ### **4. Install dependencies**
@@ -116,7 +116,7 @@ cd ~/sally_ws
 Then, source the installation script:
 
 ``` bash 
-source src/PROJECT-SALLY-/install_python_dependencies.sh
+source src/PROJECT-SALLY/install_python_dependencies.sh
 ```
 
 The script automatically:
