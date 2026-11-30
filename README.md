@@ -4,6 +4,11 @@
 
 The project explores both manual teleoperation and autonomous obstacle avoidance, using modular ROS 2 architecture that allows the different hardware components and software functionalities to communicate through topics and custom messages. 
 
+<p align="center">
+  <img src="sally/public/img/sally_render.png" alt="Vista frontal" width="380" />
+  <img src="sally/public/img/sally_render_2" alt="Vista lateral" width="380" />
+</p>
+
 ## Technologies
 
 - ROS 2 Jazzy
@@ -162,6 +167,12 @@ ros2 launch sally_bring_up sally_manual_control.launch.py
 The head teleoperation node allows the operator to adjust the two servo positions.
 
 ### **Current keyboard controls:**
+
+<p align="center">
+  <img src="sally/public/img/keyboard_mapping.png" alt="Robot SALLY" width="600"/>
+</p>
+
+
 
 #### **Servo motor control**
 
