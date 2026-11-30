@@ -5,10 +5,9 @@
 The project explores both manual teleoperation and autonomous obstacle avoidance, using modular ROS 2 architecture that allows the different hardware components and software functionalities to communicate through topics and custom messages. 
 
 <p align="center">
-  <img src="sally/public/img/sally_render.png" alt="Vista frontal" width="460" />
-  <img src="sally/public/img/sally_render_2.png" alt="Vista lateral" width="460" />
-</p>
-<p align="center">
+  <img src="sally/public/img/sally_render.png" alt="Sally Render" width="48%" />
+  <img src="sally/public/img/sally_render_2.png" alt="Sally Render Front" width="48%" />
+  <br>
   <sub><em>3D CAD model and renders designed in SolidWorks.</em></sub>
 </p>
 
